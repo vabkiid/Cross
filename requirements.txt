@@ -1,0 +1,18 @@
+google-genai>=3.0.0
+PySide6>=6.7.0
+mss>=9.0.1
+Pillow>=10.4.0
+uiautomation>=2.0.20
+sounddevice>=0.5.0
+numpy>=1.26.4
+pynput>=1.7.7
+keyring>=25.4.0
+vosk>=0.3.45
+pytest>=8.3.0
+winrt-runtime>=3.0.0; sys_platform == "win32"
+winrt-Windows.Foundation>=3.0.0; sys_platform == "win32"
+winrt-Windows.Foundation.Collections>=3.0.0; sys_platform == "win32"
+winrt-Windows.Globalization>=3.0.0; sys_platform == "win32"
+winrt-Windows.Graphics.Imaging>=3.0.0; sys_platform == "win32"
+winrt-Windows.Media.Ocr>=3.0.0; sys_platform == "win32"
+winrt-Windows.Storage.Streams>=3.0.0; sys_platform == "win32"
